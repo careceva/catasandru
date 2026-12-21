@@ -484,7 +484,7 @@ em { font-style: normal; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 19% 45%;
+  object-position: 19% 100%;
 }
 
 /* ============================================================
@@ -1532,7 +1532,7 @@ em { font-style: normal; }
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 19% 20%;
+    object-position: 19% 100%;
   }
 
   /* Rotator: same width + corners as project cards */
