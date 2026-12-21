@@ -739,6 +739,12 @@
     outline-offset: 6px;
   }
 
+  /* Fill the 4:5 frame and keep the stool's feet clear of the edge */
+  .about-photo img {
+    height: 100%;
+    object-position: 50% 65%;
+  }
+
   /* CTAs: full-width stacked, 48px min for touch */
   .about-buttons {
     margin-top: 16px;
